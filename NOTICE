@@ -1,0 +1,12 @@
+iquest-q1-inference
+
+This project is licensed under the Apache License, Version 2.0.
+
+Third-party acknowledgments:
+- The Lamport P2P AllReduce and transport protocol in csrc/nvls_fused_ar.cu,
+  csrc/lamport_tp8_router_plan.cu, and csrc/tp8_mtp_turbo.cu is adapted from
+  NVIDIA TensorRT-LLM and vLLM (Apache License 2.0).
+- Model architecture and recursive Multi-Token Prediction (MTP) draft algebra
+  follow IQuest-Q1 / OpenRT and IQuestLab/vllm-iquest-q1 (Apache License 2.0).
+- Model weights are not distributed with this repository and are governed by
+  their own license terms.

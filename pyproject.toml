@@ -1,0 +1,12 @@
+[project]
+name = "iquest-q1-inference"
+version = "1.0.0"
+description = "Standalone Hopper (sm_90a) C++20/CUDA inference engine for IQuest-Q1"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "tokenizers",
+]
+
+[tool.setuptools]
+packages = ["iq1_engine"]
